@@ -19,7 +19,7 @@ When you start the wallet software the blockchain download process will begin. D
 Just unpack the file into the data folder (see previous section 2) replacing existing folders.
 
 ## 5. Start the wallet
-Start the wallet again by double clicking on **dimecoin-qt.exe**. If you skipped the step 4. the wallet will start the "Syncing process", that requires the whole blockchain to be downloaded and computed in the data folder and may require up to two days. If you downloaded a snapshot of the blockchain from point 4 (or you are just restarting the syncing after it was interrupted) them it will take several minutes to rebuild the indexes, just wait. When the wallet starts it will begin syncing with the latest blocks which have been added to the blockchain after the snapshot you got in your data folder. 
+Start the wallet again by double clicking on **dimecoin-qt.exe**. If you skipped the step 4. the wallet will start the "Syncing process", that requires the whole blockchain to be downloaded and computed in the data folder and may require up to two days. If you downloaded a snapshot of the blockchain from point 4 (or you are just restarting the syncing after it was interrupted) then it will take several minutes to rebuild the indexes, just wait. When the wallet starts it will begin syncing with the latest blocks which have been added to the blockchain after the snapshot you got in your data folder. 
 At this point you can still use your wallet to receive coins (and send coins if the syncing process reached the poin ti time where you received some coins).
 
 ## 6. Use your wallet
