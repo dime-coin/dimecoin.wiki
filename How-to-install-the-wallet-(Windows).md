@@ -19,7 +19,7 @@ When you start the wallet software the blockchain download process will begin. D
 <a href="https://drive.google.com/open?id=1Pl5JtdunzMMDMTUZ0Z5wyeTGdpqekh2U">Snapshot of the blockchain</a>
 </p><br/>
 Just unpack the file into the data folder (see previous section 2) replacing existing folders.
-<img src="https://github.com/halfirish83/dimecoin/blob/master/wiki/installing-wallet-windows/datafolder-blockchain.jpg" width=600/>
+<img src="https://github.com/halfirish83/dimecoin/blob/master/wiki/installing-wallet-windows/datafolder-blockchain.jpg" height=300/>
 
 ## 5. Start the wallet
 Start the wallet again by double clicking on **dimecoin-qt.exe**. If you skipped the step 4. the wallet will start the "Syncing process", that requires the whole blockchain to be downloaded and computed in the data folder and may require up to two days. If you downloaded a snapshot of the blockchain from point 4 (or you are just restarting the syncing after it was interrupted) then it will take several minutes to rebuild the indexes, just wait. When the wallet starts it will begin syncing with the latest blocks which have been added to the blockchain after the snapshot you got in your data folder. 
