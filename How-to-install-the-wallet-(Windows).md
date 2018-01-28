@@ -7,14 +7,14 @@ Download the windows release form the link below and unpack the files into your 
 Start the wallet application by double clicking on the file **dimecoin-qt.exe** so that the data folder gets created in <p>
 `C:\Users\YourUserName\AppData\Roaming\Dimecoin` 
 </p>
-then close the wallet application (no need to wait for the syncing process) and copy the the updated dimecoin.conf file (link below) into the the data folder<br/>
+then close the wallet application (no need to wait for the syncing process) and copy the the updated dimecoin.conf file (link below) into the the data folder<br/><br/>
 
 <p><a href="https://github.com/halfirish83/builds/blob/master/dimecoin.conf">dimecoin.conf</a> </p>
 
 ## 4. Download the blockchain - optional
 When you start the wallet software the blockchain download process will begin. Downloading and computing the whole blockchain may take up to 2 days (depending on your internet download speed and CPU power). To speed up the process you may want to download a recent snapshot of the blockchain from the link below:
 <p>
-`<a href="https://drive.google.com/open?id=1Pl5JtdunzMMDMTUZ0Z5wyeTGdpqekh2U">Snapshot of the blockchain</a>`
+<a href="https://drive.google.com/open?id=1Pl5JtdunzMMDMTUZ0Z5wyeTGdpqekh2U">Snapshot of the blockchain</a>
 </p><br/>
 Just unpack the file into the data folder (see previous section 2) replacing existing folders.
 
