@@ -1,7 +1,7 @@
 ## 1. Download the wallet software
 Download the windows release form the link below and unpack the files into your favourite folder
 <p>
-<a href="https://github.com/halfirish83/builds/blob/master/1.7.0.2/Windows/Dimecoin-Qt-1.7.0.2.rar">Download the Windows release</a> </p>
+<a href="https://github.com/halfirish83/builds/raw/master/1.7.0.2/Windows/Dimecoin-Qt-1.7.0.2.rar">Download the Windows release</a> </p>
 
 ## 2. Add network nodes
 Start the wallet application by double clicking on the file **dimecoin-qt.exe** so that the data folder gets created in <p>
