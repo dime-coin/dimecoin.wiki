@@ -17,9 +17,11 @@ If you have not started the wallet yet, you can do it by double clicking the Dim
 The syncing process requires the whole blockchain to be downloaded from the other nodes of the network. It starts slow but then gets faster after some time, nevertheless that may require a long time (even 1 day or more) depending on your internet download speed and CPU power. 
 
 ## 3. [Optional] Speed up the syncing process
-To speed up the syncing process, you may want to download a recent snapshot of the blockchain from the link below: Just copy the file into the dimecoin data folder located at `C:\Users\[YourUser]\AppData\Roamig\Dimecoin`, **close the wallet application** and run the self extraxting package (confirm overwriting existing files).
+To speed up the syncing process, you may want to download a recent snapshot of the blockchain from the link below: Just copy the file into the dimecoin data folder located at `C:\Users\[YourUser]\AppData\Roamig\Dimecoin`, **close the wallet application** and extract the package (confirm overwriting existing files).
 <p>
-<a href="https://drive.google.com/open?id=1WrI59Dl_0_bZegfk1aSjrk62hBbHy-oT">Snapshot of the blockchain</a>
+<br/>
+<a href="https://drive.google.com/open?id=1Pl5JtdunzMMDMTUZ0Z5wyeTGdpqekh2U">Snapshot of the blockchain (Rar archive - <a href="https://www.win-rar.com/fileadmin/winrar-versions/winrar/wrar550.exe">get WinRar here</a>)<br/>
+<a href="https://drive.google.com/open?id=1WrI59Dl_0_bZegfk1aSjrk62hBbHy-oT">Snapshot of the blockchain (self extracting archive)</a>
 </p><br/>
 
 ## 4. Use your wallet
