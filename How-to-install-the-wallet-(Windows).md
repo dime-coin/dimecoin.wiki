@@ -12,7 +12,7 @@ and run the installer confirming all the required steps.
 ## 2. Start the wallet
 If you have not started the wallet yet, you can do it by double clicking the Dimecoin icon on your desktop. The wallet will start looking for network nodes: after a couple of minutes the "Syncing process" will start:
 
-<img src="https://github.com/halfirish83/dimecoin/blob/master/wiki/installing-wallet-windows/wallet-syncing_explained.jpg"/> 
+<img src="https://github.com/halfirish83/dimecoin/blob/master/wiki/installing-wallet-windows/wallet-syncing_explained.jpg" Width="100%"/> 
 
 The syncing process requires the whole blockchain to be downloaded from the other nodes of the network. It starts slow but then gets faster after some time, nevertheless that may require a long time (even 1 day or more) depending on your internet download speed and CPU power. 
 
