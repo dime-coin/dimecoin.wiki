@@ -1,7 +1,7 @@
-1. [Install the wallet](https://github.com/halfirish83/dimecoin/wiki/How-to-install-the-wallet-%28Windows%29/_edit#1-install-the-wallet)
-2. [Start the wallet](https://github.com/halfirish83/dimecoin/wiki/How-to-install-the-wallet-%28Windows%29/_edit#2-start-the-wallet)
-3. [(Optional) Speed up the syncing](https://github.com/halfirish83/dimecoin/wiki/How-to-install-the-wallet-(Windows)#3-optional-speed-up-the-syncing-process)
-4. [Use your wallet](https://github.com/halfirish83/dimecoin/wiki/How-to-install-the-wallet-%28Windows%29/_edit#4-use-your-wallet)
+1. [Install the wallet](#1-install-the-wallet)
+2. [Start the wallet](#2-start-the-wallet)
+3. [(Optional) Speed up the syncing](#3-optional-speed-up-the-syncing-process)
+4. [Use your wallet](#4-use-your-wallet)
 
 ## 1. Install the Wallet
 Download the windows installer form the link below
