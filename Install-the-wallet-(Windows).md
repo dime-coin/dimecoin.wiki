@@ -1,7 +1,6 @@
 1. [Install the wallet](#1-install-the-wallet)
 2. [Start the wallet](#2-start-the-wallet)
-3. [(Optional) Speed up the syncing](#3-optional-speed-up-the-syncing-process)
-4. [Use your wallet](#4-use-your-wallet)
+3. [Use your wallet](#3-use-your-wallet)
 
 ## 1. Install the Wallet
 Download the windows installer form the link below
@@ -25,3 +24,7 @@ The syncing process requires the whole blockchain to be downloaded from the othe
 ## 3. Use your wallet
 Start the wallet by double clicking the icon on the desktop: wait for wallet to load and/or index the blockchain on the disk (**this may take several minutes** if you just downloaded the blockchain from previous point 3). After the wallet is started, it will sync the blockchain with the most recent transactions that happened since you last started it.
 Your wallet will eventually show you the most updated value for your balance and the full history of your transactions. You can now start sending and receiving your DIME!
+
+You may be interested also in:
+
+[[Speed up the syncing process]]
