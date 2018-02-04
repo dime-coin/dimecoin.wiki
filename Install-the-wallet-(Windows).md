@@ -22,14 +22,6 @@ If you have not started the wallet yet, you can do it by double clicking the Dim
 
 The syncing process requires the whole blockchain to be downloaded from the other nodes of the network. It starts slow but then gets faster after some time, nevertheless that may require a long time (even 1 day or more) depending on your internet download speed and CPU power. 
 
-## 3. [Optional] Speed up the syncing process
-To speed up the syncing process, you may want to download a recent snapshot of the blockchain from the link below: Just copy the file into the dimecoin data folder located at `C:\Users\[YourUser]\AppData\Roamig\Dimecoin`, **close the wallet application** and extract the package (confirm overwriting existing files).
-<p>
-<br/>
-<a href="https://drive.google.com/open?id=1Pl5JtdunzMMDMTUZ0Z5wyeTGdpqekh2U">Snapshot of the blockchain </a>(Rar archive - <a href="https://www.win-rar.com/fileadmin/winrar-versions/winrar/wrar550.exe">get WinRar here</a>)<br/>
-<a href="https://drive.google.com/open?id=1WrI59Dl_0_bZegfk1aSjrk62hBbHy-oT">Snapshot of the blockchain</a> (self extracting archive)
-</p><br/>
-
-## 4. Use your wallet
+## 3. Use your wallet
 Start the wallet by double clicking the icon on the desktop: wait for wallet to load and/or index the blockchain on the disk (**this may take several minutes** if you just downloaded the blockchain from previous point 3). After the wallet is started, it will sync the blockchain with the most recent transactions that happened since you last started it.
 Your wallet will eventually show you the most updated value for your balance and the full history of your transactions. You can now start sending and receiving your DIME!
