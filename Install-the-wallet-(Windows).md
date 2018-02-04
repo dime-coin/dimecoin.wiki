@@ -28,3 +28,4 @@ Your wallet will eventually show you the most updated value for your balance and
 You may be interested also in:
 
 [Speed up the syncing process](https://github.com/dime-coin/dimecoin/wiki/Speed-up-the-syncyng-process)
+[Update network nodes](Speed up the connection to network nodes (dimecoin.conf))
