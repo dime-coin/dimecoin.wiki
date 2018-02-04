@@ -5,4 +5,4 @@ In this Wiki you will find tutorials for the most common operations you may need
 
 [[Speed up the syncyng process]]
 
-[[Speed up the connection to network nodes (dimecoin.conf)]]
+[[Update network nodes (dimecoin.conf)]]
