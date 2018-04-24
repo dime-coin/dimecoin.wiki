@@ -11,7 +11,7 @@ and run the installer confirming all the required steps.
 <br/>
 
 * Please notice that you may get an **unrecognised application** warning from Windows, just click _More informations_ and then click _Run anyway_. Or you get a warning about an "Unknown application author", just confirm it.
-* Please notice that in rare cases some **antivirus** software may report an alert: this is due to a coin mining feature that of the wallet: that is a false positive, indeed that feature is not used by the software and has been left there to be considered for later removal.
+* Please notice that in rare cases some **antivirus** software may report an alert: that is a false positive, indeed the coin mining feature, which was already unused in previous versions, has been removed.
 
 ## 2. Start the wallet
 If you have not started the wallet yet, you can do it by double clicking the Dimecoin icon on your desktop. The wallet will start looking for network nodes: after a couple of minutes the "Syncing process" will start:
