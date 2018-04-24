@@ -5,7 +5,7 @@
 ## 1. Install the Wallet
 Download the windows installer form the link below
 <p>
-<a href="https://github.com/halfirish83/builds/raw/master/1.7.0.2/Windows/SetupDimecoin_1.7.0.2.exe">Windows Setup 1.7.0.2</a> </p>
+<a href="https://github.com/dime-coin/dimecoin/releases/download/1.8.0/Dimecoin-v1.8.0-64bit-install.exe">Windows Setup 1.8.0.0</a> </p>
 and run the installer confirming all the required steps.
 <br/>
 <br/>
