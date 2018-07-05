@@ -15,7 +15,7 @@ Currently there is no self-extracting archive like there is for the Windows wall
 After you have installed and opened the Mac Wallet, make sure to close down the application. Then extract the snapshot files into the supporting data folder (the above path), once all files are extracted make sure to delete the original .rar file as it is a rather large ~1.5GB file and there is no need to keep that archive after you extract the files.
 
 **<a href="https://dimecoin.nyc3.digitaloceanspaces.com/files/BlockchainSnapshot5-23-2018.zip">Click here to download</a> the Dimecoin blockchain snapshot (ZIP)
-<br><a href="https://mega.nz/#!POYjEZJZ!isXGprskZbLP4KnLNuNHcbI279s6FnLcsj8Vydm_sio">(Mirror link *Older Snapshot)</a>**
+<br><a href="https://mega.nz/#!bLIlSAwR!98OTKPvO8AR9dcu-Q_d_s9RJ4LfXobjX9Wo0n54BC0Y">(Mirror link *Older Snapshot)</a>**
 </p>
 <br>
 
@@ -25,4 +25,4 @@ After you have installed and opened the Mac Wallet, make sure to close down the 
 We also have the blockchain snapshot packaged inside of a compressed .rar file for our Linux users which you can download from the link below:
 
 **<a href="https://dimecoin.nyc3.digitaloceanspaces.com/files/Dimecoin_Blockchain_20180125.rar">Click here to download</a> the Dimecoin blockchain snapshot (RAR archive)
-<br><a href="https://mega.nz/#!POYjEZJZ!isXGprskZbLP4KnLNuNHcbI279s6FnLcsj8Vydm_sio">(Mirror link)</a>**
+<br><a href="https://mega.nz/#!bLIlSAwR!98OTKPvO8AR9dcu-Q_d_s9RJ4LfXobjX9Wo0n54BC0Y">(Mirror link)</a>**
