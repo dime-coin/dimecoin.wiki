@@ -7,3 +7,4 @@ put it in the dimecoin data folder, and **restart the wallet**.
 `
 C:\USERS\YOURUSER\APPDATA\ROAMING\DIMECOIN 
 `
+* Updated June 23rd, 2018 *
