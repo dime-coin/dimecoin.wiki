@@ -5,8 +5,10 @@ In this Wiki you will find tutorials for the most common operations you may need
 
 [[Install the wallet (Linux)]]
 
+## Speeding up the syncing process
+
+[For Wallet versions **v1.9.0-beta1 and above**](https://github.com/dime-coin/dimecoin/wiki/Dimecoin-Wallet-v1.9.0-beta1-Blockchain-Snapshot)
+
+[For wallets (versions **v1.8.0 and below**)](https://github.com/dime-coin/dimecoin/wiki/Speed-up-the-Syncing-Process)
+
 [[Update network nodes (dimecoin.conf)]]
-
-[[Speed up the syncing process (**includes Blockchain snapshot for Wallet versions v1.8.0 and below**)]]
-
-[Blockchain Snapshot: **For Wallet v1.9.0-beta1**](https://github.com/dime-coin/dimecoin/wiki/Dimecoin-Wallet-v1.9.0-beta1-Blockchain-Snapshot)
