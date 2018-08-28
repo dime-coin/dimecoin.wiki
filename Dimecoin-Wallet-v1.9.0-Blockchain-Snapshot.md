@@ -1,4 +1,4 @@
-Below are links to the updated blockchain snapshot, to be used strictly for v1.9.0 of the wallets.
+Below are links to the updated blockchain snapshot, to be used strictly with wallet versions >= 1.9
 
 [Click here to download](https://dimecoin.nyc3.digitaloceanspaces.com/files/BlockchainSnapshot-v1.9.0-7-9-18.zip)
 
