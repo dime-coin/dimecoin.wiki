@@ -9,6 +9,4 @@ In this Wiki you will find tutorials for the most common operations you may need
 
 [For Wallet versions **v1.9.0 and above**](https://github.com/dime-coin/dimecoin/wiki/Dimecoin-Wallet-v1.9.0-Blockchain-Snapshot)
 
-[For wallets (versions **v1.8.0 and below**)](https://github.com/dime-coin/dimecoin/wiki/Speed-up-the-Syncing-Process)
-
 [[Update network nodes (dimecoin.conf)]]
