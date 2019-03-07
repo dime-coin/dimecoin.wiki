@@ -5,8 +5,8 @@
 ## 1. Install the Wallet
 Download the windows installer that fits your system architecture form the link below
 <p>
-<a href="https://github.com/dime-coin/dimecoin/releases/download/1.9.1.0/dimecoin-1.9.1.0-win32-setup.exe">32bit Windows Setup 1.9.1.0</a> <br>
-<a href="https://github.com/dime-coin/dimecoin/releases/download/1.9.0.1/dimecoin-1.9.1.0-win64-setup.exe">64bit Windows Setup 1.9.1.0</a> </p>
+<a href="https://github.com/dime-coin/dimecoin/releases/download/1.10.0.1/dimecoin-1.10.0.1-win32-setup.exe">32bit Windows Setup 1.10.0.1</a> <br>
+<a href="https://github.com/dime-coin/dimecoin/releases/download/1.10.0.1/dimecoin-1.10.0.1-win64-setup.exe">64bit Windows Setup 1.10.0.1</a> </p>
 and run the installer confirming all the required steps.
 <br/>
 <br/>
